@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page parfum</title>
+    <link rel="stylesheet" href="style_categ.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://kit.fontawesome.com/2b71c3586d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+                                                <!-- Entête de la page -->
+    <header class="bg-light border-bottom fixed-top">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="img/jaara.png" alt="logo de la boutique">
+            </div>
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Cherchez un produit" aria-label="Search">
+                <button class="btn btn-outline-orange" type="submit">Rechercher</button>
+            </form>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                                                        <!-- Menu déroulant Produits -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-bold text-white" href="#" id="produitsDropdown" 
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Produits
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="produitsDropdown">
+                        <li><a class="dropdown-item" href="parfum.html">Parfum</a></li>
+                        <li><a class="dropdown-item" href="sac.html">Sac</a></li>
+                        <li><a class="dropdown-item" href="chaussure.html">Chaussures</a></li>
+                        <li><a class="dropdown-item" href="hijab.html">Hijab & Accessoires</a></li>
+                        <li><a class="dropdown-item" href="femme.html">Mode Femmes</a></li>
+                    </ul>
+                </li>
+                <li><a href="connexion.html">Se connecter</a></li>
+            </ul>
+            <!-- Icône panier -->
+            <div class="cart">
+                <a href="commande.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Panier
+                <!-- <span id="cart-count">0</span> -->
+                </a>
+            </div>
+        </nav>
+    </header>
+
+                                             <!-- ANNIMATION D'ACCUEIL -->
+    <div class="section-carousel">
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+        <!-- Annimation 1 -->
+        <div class="carousel-item active">
+            <img src="img/slideparfum.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Parfums Chic</h2>
+                <p>Des notes florales lumineuses qui parfument délicatement la peau et laissent une sensation de pureté naturelle.</p>
+            </div>
+        </div>
+    </div>
+                                                <!-- SECTION PRODUITS -->
+    <section class="category-section">
+        <h2>Parfums</h2>
+        <div class="product-grid">
+
+            <!-- Produit 1 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum1.jpg" alt="Parfum Royal">
+                <h3>Royal Ramba 2 bouteilles 100ml et 10ml</h3>
+                <p class="price">3 000 FCFA <span class="old-price">6 000 FCFA</span></p>
+                <span class="discount">-18%</span>
+                <button onclick="addToCart('Royal Ramba 2 bouteilles 100ml et 10ml', 3000)">Ajouter au panier</button>
+            </div>
+
+            <!-- Produit 2 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum2.jpg" alt="Parfum Oud">
+                <h3>Parfum Oud Orchid - Marron -100ml</h3>
+                <p class="price">5 500 FCFA </p>
+                <button onclick="addToCart('Parfum Oud Orchid - Marron -100ml', 5500)">Ajouter au panier</button>
+            </div>
+            
+            <!-- Produit 3 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum3.jpg" alt="Parfum MOUSUF">
+                <h3>MOUSUF – Emiratie Ard Al Zaafaran</h3>
+                <p class="price">11 875 FCFA <span class="old-price">14 000 FCFA</span></p>
+                <span class="discount">-15%</span>
+                <button onclick="addToCart('MOUSUF – Emiratie Ard Al Zaafaran', 11875)">Ajouter au panier</button>
+            </div>
+
+            <!-- Produit 4 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum4.jpg" alt="Parfum James">
+                <h3>James Martin Trousse de Parfum Matelot</h3>
+                <p class="price">22 300 FCFA <span class="old-price">25 000 FCFA</span></p>
+                <span class="discount">-11%</span>
+                <button onclick="addToCart('James Martin Trousse de Parfum Matelot', 22300)">Ajouter au panier</button>
+            </div>
+
+            <!-- Produit 5 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum5.jpg" alt="Diffuseur Parfum">
+                <h3>Diffuseur de Parfum Automatique</h3>
+                <p class="price">12 000 FCFA</p>
+                <button onclick="addToCart('Diffuseur de Parfum Automatique', 12000)">Ajouter au panier</button>
+            </div>
+
+            <!-- Produit 6 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum6.jpg" alt="Parfum Elite">
+                <h3>Elite Silver Max Parfum 50ml Pour Homme</h3>
+                <p class="price">1 700 FCFA </p>
+                <button onclick="addToCart('Elite Silver Max Parfum 50ml Pour Homme', 1700)">Ajouter au panier</button>
+            </div>
+            
+            <!-- Produit 7 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum7.jpg" alt="Parfum MOUSUF">
+                <h3>Lattafa Mousuf Wardi - 100ml Pour Femme</h3>
+                <p class="price">11 875 FCFA <span class="old-price">14 000 FCFA</span></p>
+                <span class="discount">-15%</span>
+                <button onclick="addToCart('Lattafa Mousuf Wardi - 100ml Pour Femme', 11875)">Ajouter au panier</button>
+            </div>
+
+            <!-- Produit 8 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum8.jpg" alt="Parfum Ghandour">
+                <h3>Ghandour Huile de parfum IKS lot de 3</h3>
+                <p class="price">6 000 FCFA <span class="old-price">7 500</span></p>
+                <span class="discount">-20%</span>
+                <button onclick="addToCart('Ghandour Huile de parfum IKS lot de 3', 6000)">Ajouter au panier</button>
+            </div>
+            <!-- Produit 9 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum9.jpg" alt="Parfum Rifaqaat">
+                <h3>Nova DESODORISANT NOVAFRESH</h3>
+                <p class="price">1 000 FCFA</p>
+                <button onclick="addToCart('Nova DESODORISANT NOVAFRESH', 1000)">Ajouter au panier</button>
+            </div>
+
+            <!-- Produit 10 -->
+            <div class="product-card">
+                <img src="img/parfum/parfum10.jpg" alt="DEodorant Nova">
+                <h3>Déodorant Nova pour Homme 200 ml</h3>
+                <p class="price">2 000 FCFA</p>
+                <button onclick="addToCart('Déodorant Nova pour Homme 200 ml', 2000)">Ajouter au panier</button>
+            </div>
+
+        </div>
+    </section>
+    
+                                                        <!-- FOOTER -->
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section logo">
+        <h2>Ma Boutique</h2>
+        <p>Votre partenaire shopping en ligne.</p>
+        </div>
+
+        <div class="footer-section liens">
+        <h3>Liens utiles</h3>
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle " href="#" id="produitsDropdown" 
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Produits
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="produitsDropdown">
+                        <li><a class="dropdown-item" href="parfum.html">Parfum</a></li>
+                        <li><a class="dropdown-item" href="sac.html">Sac</a></li>
+                        <li><a class="dropdown-item" href="chaussure.html">Chaussures</a></li>
+                        <li><a class="dropdown-item" href="hijab.html">Hijab & Accessoires</a></li>
+                        <li><a class="dropdown-item" href="femme.html">Mode Femmes</a></li>
+                    </ul>
+                </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+        <div class="footer-section newsletter">
+        <h3>Abonnez-vous</h3>
+        <form id="newsletterForm">
+            <input type="email" id="email" placeholder="Votre email" required>
+            <button type="submit">S'inscrire</button>
+            <p id="message"></p>
+        </form>
+        </div>
+
+        <div class="footer-section contact">
+        <h3>Nous contacter</h3>
+        <form id="contactForm">
+            <input type="text" id="nom" placeholder="Votre nom" required>
+            <input type="email" id="contactEmail" placeholder="Votre email" required>
+            <textarea id="messageContact" placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+            <p id="confirmationContact"></p>
+        </form>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; <span id="annee"></span> JAARA. Tous droits réservés.</p>
+    </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Script panier -->
+    <script>
+            function addToCart(name, price) {
+                let cart = JSON.parse(localStorage.getItem("cart")) || [];
+                let existing = cart.find(item => item.name === name);
+
+                if (existing) {
+                    existing.quantity += 1;
+                } else {
+                    cart.push({ name: name, price: price, quantity: 1 });
+                }
+
+                localStorage.setItem("cart", JSON.stringify(cart));
+                alert("Produit ajouté au panier !");
+            }
+    </script>
+
+</body>
+</html>

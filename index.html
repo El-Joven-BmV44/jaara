@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://kit.fontawesome.com/2b71c3586d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+                                                <!-- Entête de la page -->
+    <header class="bg-light border-bottom fixed-top">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="img/jaara.png" alt="logo de la boutique">
+            </div>
+            <form class="d-flex" id="search-form">
+                <input class="form-control me-2" type="search" id="search-input" placeholder="Cherchez un produit" aria-label="Search">
+                <button class="btn btn-outline-orange" type="submit">Rechercher</button>
+            </form>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                                                        <!-- Menu déroulant Produits -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-bold text-white" href="#" id="produitsDropdown" 
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Produits
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="produitsDropdown">
+                        <li><a class="dropdown-item" href="parfum.html">Parfum</a></li>
+                        <li><a class="dropdown-item" href="sac.html">Sac</a></li>
+                        <li><a class="dropdown-item" href="chaussure.html">Chaussures</a></li>
+                        <li><a class="dropdown-item" href="hijab.html">Hijab & Accessoires</a></li>
+                        <li><a class="dropdown-item" href="femme.html">Mode Femmes</a></li>
+                    </ul>
+                </li>
+                <li><a href="connexion.html">Se connecter</a></li>
+            </ul>
+            <!-- Icône panier -->
+            <div class="cart">
+                <a href="commande.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Panier
+                <!-- <span id="cart-count">0</span> -->
+                </a>
+            </div>
+        </nav>
+    </header>
+
+                                                    <!-- ANNIMATION D'ACCUEIL -->
+    <div class="section-carousel">
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+        <!-- Annimation 1 -->
+        <div class="carousel-item active">
+            <img src="img/slideparfum.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Parfums Chic</h2>
+                <p>Des notes florales lumineuses qui parfument délicatement la peau et laissent une sensation de pureté naturelle.</p>
+            </div>
+        </div>
+        <!-- Annimation 2 -->
+        <div class="carousel-item">
+            <img src="img/slide2.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Sacs</h2>
+                <p>Des lignes épurées pour un look moderne et intemporel, parfait en toutes occasions.</p>
+            </div>
+        </div>
+        <!-- Annimation 3 -->
+        <div class="carousel-item">
+            <img src="img/slidechaussure.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Chaussures</h2>
+                <p>Talons ou plats, chaque paire est conçue pour révéler votre élégance naturelle.</p>
+            </div>
+        </div>
+        <!-- Annimation 4 -->
+        <div class="carousel-item">
+            <img src="img/slidehijab.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Hijab & Accessoires</h2>
+                <p>Accessoires pensés pour rehausser votre hijab avec élégance et subtilité.</p>
+            </div>
+        </div>
+        <!-- Annimation 5 -->
+        <div class="carousel-item">
+            <img src="img/slidefemme.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Mode Femmes</h2>
+                <p>Minimalistes et chics, ces pièces subliment votre look en toute simplicité.</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+                                                    <!-- CATEGORIES -->
+    <section class="py-4">
+    <div class="container">
+        <div class="row g-3">
+            <div class="col text-center">
+                <a href="parfum.html">
+                    <div class="category-box">🌸<br>Parfums</div>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="sac.html">
+                    <div class="category-box">👜<br>Sacs</div>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="chaussure.html">
+                    <div class="category-box">👟<br>Chaussures</div>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="hijab.html">
+                    <div class="category-box">🧕<br>Hijab & Accessoires</div>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="femme.html">
+                    <div class="category-box">👗<br>Mode Femmes</div>
+                </a>
+            </div>
+        </div>
+    </div>
+    </section>
+
+                                                    <!-- SPECIAL OFFER -->
+    <section class="py-4">
+    <div class="container">
+        <div class="special-offer text-center">
+            <h3>Offre spéciale : -50%</h3>
+            <p>Ne manquez pas cette offre incroyable !</p>
+            <button>Acheter maintenant</button>
+        </div>
+    </div>
+    </section>
+
+                                                        <!-- PRODUCTS -->
+    <section class="py-4">
+    <div class="container">
+        <h3 class="mb-3">Nouveautés</h3>
+        <div class="row g-3">
+        <div class="col-md-3" >
+            <div class="product-card text-center">
+            <img src="img/parfum/parfum2.jpg" class="img-fluid" alt="Parfum Oud">
+            <h5>Parfum Oud Orchid - Marron -100ml</h5>
+            <p>5 500 FCFA</p>
+            <button onclick="addToCart('Parfum Oud Orchid - Marron -100ml', 5500)">Ajouter au panier</button>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="product-card text-center">
+            <img src="img/hijab1.jpg" class="img-fluid" alt="Voile Hijab">
+            <h5>Pack de 12 Voile Habiba en Coton - Multicouleur</h5>
+            <p>10 500 FCFA</p>
+            <button onclick="addToCart('Pack de 12 Voile Habiba en Coton - Multicouleur', 10500)">Ajouter au panier</button>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="product-card text-center">
+            <img src="img/chaussure1.jpg" class="img-fluid" alt="Chaussure Enfant">
+            <h5>Enfant Fille Sneakers Respirant</h5>
+            <p>5 600 FCFA</p>
+            <label for="size-chaussure1">Pointure :</label>
+                <select id="size-chaussure11" name="size">
+                    <option value="">-- Choisir --</option>
+                    <option value="20">20</option>
+                    <option value="22">22</option>
+                    <option value="25">25</option>
+                    <option value="27">27</option>
+                </select>
+                <button onclick="addToCart('Enfant Fille Sneakers Respirant', 5600, document.getElementById('size-chaussure11').value)">Ajouter au panier</button>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="product-card text-center">
+            <img src="img/femme1.jpg" class="img-fluid" alt="Maillot De Bain Femme">
+            <h5>Bikini Maillot de bain - bleu turquoise</h5>
+            <p>9 500 FCFA</p>
+            <label for="size-femme11">Taille :</label>
+            <select id="size-femme11" name="size">
+                <option value="">-- Choisir --</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+            </select>
+            <button onclick="addToCart('Bikini Maillot de bain - bleu turquoise', 9500, document.getElementById('size-femme11').value)">Ajouter au panier</button>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+                                                        <!-- FOOTER -->
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section logo">
+        <h2>Ma Boutique</h2>
+        <p>Votre partenaire shopping en ligne.</p>
+        </div>
+
+        <div class="footer-section liens">
+        <h3>Liens utiles</h3>
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle " href="#" id="produitsDropdown" 
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Produits
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="produitsDropdown">
+                        <li><a class="dropdown-item" href="parfum.html">Parfum</a></li>
+                        <li><a class="dropdown-item" href="sac.html">Sac</a></li>
+                        <li><a class="dropdown-item" href="chaussure.html">Chaussures</a></li>
+                        <li><a class="dropdown-item" href="hijab.html">Hijab & Accessoires</a></li>
+                        <li><a class="dropdown-item" href="femme.html">Mode Femmes</a></li>
+                    </ul>
+                </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+        <div class="footer-section newsletter">
+        <h3>Abonnez-vous</h3>
+        <form id="newsletterForm">
+            <input type="email" id="email" placeholder="Votre email" required>
+            <button type="submit">S'inscrire</button>
+            <p id="message"></p>
+        </form>
+        </div>
+
+        <div class="footer-section contact">
+        <h3>Nous contacter</h3>
+        <form id="contactForm">
+            <input type="text" id="nom" placeholder="Votre nom" required>
+            <input type="email" id="contactEmail" placeholder="Votre email" required>
+            <textarea id="messageContact" placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+            <p id="confirmationContact"></p>
+        </form>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; <span id="annee"></span> JAARA. Tous droits réservés.</p>
+    </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById("search-form").addEventListener("submit", function(e) {
+            e.preventDefault(); // éviter le rechargement direct
+
+            let keyword = document.getElementById("search-input").value.trim();
+            if(keyword !== "") {
+                // Redirection vers une page recherche
+                window.location.href = "recherche.html?q=" + encodeURIComponent(keyword);
+            } else {
+                alert("Veuillez entrer un mot clé pour rechercher un produit.");
+            }
+        });
+        function addToCart(name, price, size = "") {
+                let cart = JSON.parse(localStorage.getItem("cart")) || [];
+                let existing = cart.find(item => item.name === name);
+                
+                if (existing) {
+                    existing.quantity += 1;
+                } else {
+                    cart.push({ name: name, price: price, size: size, quantity: 1 });
+                }
+
+                localStorage.setItem("cart", JSON.stringify(cart));
+
+                let message = size ? `Produit (pointure ${size}) a été ajouté au panier.` 
+                                : `Produit a été ajouté au panier.`;
+                alert(message);
+            }
+    </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votre commande</title>
+    <link rel="stylesheet" href="style_comm.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Votre commande</h2>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Supprimer</th>
+                </tr>
+            </thead>
+            <tbody id="order-list"></tbody>
+            <tbody id="cart-items">
+                <!-- Les articles seront ajoutés ici en JS -->
+            </tbody>
+        </table>
+
+        <div class="cart-summary">
+            <h3>Total : <span id="cart-total">0</span> FCFA</h3>
+            <button id="validate-order">Valider la commande</button>
+        </div>
+    </div>
+
+    <script>
+        // Récupération du panier depuis le localStorage
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        const cartItems = document.getElementById("cart-items");
+        const cartTotal = document.getElementById("cart-total");
+
+        // Affichage du panier
+        function displayCart() {
+            cartItems.innerHTML = "";
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                let itemTotal = item.price * item.quantity;
+                total += itemTotal;
+
+                // Si la pointure existe, on l'affiche entre parenthèses
+                let sizeInfo = item.size ? ` (Pointure: ${item.size})` : "";
+
+                cartItems.innerHTML += `
+                    <tr>
+                        <td>${item.name}${sizeInfo}</td>
+                        <td>${item.price} FCFA</td>
+                        <td>
+                            <input type="number" value="${item.quantity}" min="1" onchange="updateQuantity(${index}, this.value)">
+                        </td>
+                        <td>${itemTotal} FCFA</td>
+                        <td><button onclick="removeItem(${index})">X</button></td>
+                    </tr>
+                `;
+            });
+
+            cartTotal.textContent = total;
+            localStorage.setItem("cart", JSON.stringify(cart));
+        }
+
+        // Modifier la quantité
+        function updateQuantity(index, quantity) {
+            cart[index].quantity = parseInt(quantity);
+            displayCart();
+        }
+
+        // Supprimer un produit
+        function removeItem(index) {
+            cart.splice(index, 1);
+            displayCart();
+        }
+
+        // Validation de la commande
+        document.getElementById("validate-order").addEventListener("click", function() {
+            alert("Commande validée avec succès !");
+            localStorage.removeItem("cart");
+            window.location.href = "index.html"; // retour à la boutique
+        });
+
+        // Lancer affichage
+        displayCart();
+    </script>
+
+
+</body>
+</html>
